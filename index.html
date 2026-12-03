@@ -79,13 +79,7 @@ a{color:var(--gold)}
 </style>
 <section class="join" aria-label="Free devotional signup"><div class="in">
   <div><h3>Get Faith Before Everything, free</h3><p>A 30-day devotional to put God first every morning, plus 10% off anything in God's Access Academy.</p></div>
-  <form class="sform" method="post" action="https://godsaccess.com/contact#contact_form" target="_blank" accept-charset="UTF-8">
-    <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓">
-    <input type="hidden" name="contact[tags]" value="newsletter,renew-games">
-    <input type="email" name="contact[email]" placeholder="Your email" required aria-label="Your email">
-    <button class="pk" type="submit">Send it to me</button>
-    <small>Opens the God's Access shop to confirm. Unsubscribe anytime.</small>
-  </form>
+  <div class="sform" style="justify-content:flex-start"><a class="pk" href="https://godsaccess.com/pages/faith-before-everything" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font-weight:500">Get my free devotional</a><small>Opens the God's Access shop. Enter your email there and it lands in your inbox.</small></div>
 </div></section>
 
 <style>
@@ -247,7 +241,7 @@ $('back').addEventListener('click',close);
 $('help').addEventListener('click',()=>{calm=true;hidePop();try{aud.pause()}catch(e){}const p=$('play');p.innerHTML=`<h2>You don't have to carry this alone</h2><p class="how">If you're in the U.S., call or text <b style="color:var(--gold)">988</b> (Suicide & Crisis Lifeline), any time, day or night. You can also chat at 988lifeline.org. If you're in danger right now, call <b style="color:var(--gold)">911</b>. Outside the U.S., call your local emergency number.</p><p class="how">Reaching out isn't weakness. It's wisdom.</p><button class="pk" id="bk2">Back to games</button>`;$('bk2').onclick=close;});
 // gentle popups: each shows once, never after the 988 help screen this visit
 let calm=false;W.pops=W.pops||{};
-const FORM=`<form class="sform" style="justify-content:center" method="post" action="https://godsaccess.com/contact#contact_form" target="_blank" accept-charset="UTF-8"><input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter,renew-games"><input type="email" name="contact[email]" placeholder="Your email" required aria-label="Your email"><button class="pk" type="submit">Send it to me</button></form>`;
+const FORM=`<a class="go" href="https://godsaccess.com/pages/faith-before-everything" target="_blank" rel="noopener">Get my free devotional</a>`;
 const POPS={
  1:`<p class="lab" style="color:var(--gold);font-size:13px;margin:0">Your first gem 💎</p><h3 id="poph">Start every morning like this</h3><p>Get Faith Before Everything, a free 30-day devotional, plus 10% off God's Access Academy.</p>${FORM}`,
  3:`<p style="color:var(--gold);font-size:13px;margin:0">3 gems collected</p><h3 id="poph">Want to go deeper than a game?</h3><p>Still Here is a peer-support workbook for mental health and faith, from a woman who's walked it too.</p><a class="go" target="_blank" href="https://godsaccess.com/products/still-here">See Still Here</a>`,
@@ -256,7 +250,7 @@ const POPS={
 const showPop=n=>{if(calm||W.pops[n]||!POPS[n])return;W.pops[n]=1;save();setTimeout(()=>{$('popbody').innerHTML=POPS[n];$('pop').classList.add('on');$('popx').focus()},1600)};
 const hidePop=()=>$('pop').classList.remove('on');
 $('popx').onclick=hidePop;$('poplater').onclick=hidePop;$('pop').addEventListener('click',e=>{if(e.target.id==='pop')hidePop()});
-$('pop').addEventListener('submit',()=>setTimeout(hidePop,300));
+$('pop').addEventListener('click',e=>{if(e.target.closest('a.go'))setTimeout(hidePop,300)});
 const win=(el,verse,ref)=>{const had=G.filter(g=>W[g.id]).length;W[cur]=1;save();const now=G.filter(g=>W[g.id]).length;if(now>had)showPop(now);const d=document.createElement('div');d.className='win';d.innerHTML=`<div class="g">💎</div><h3>Gem collected</h3>${verse?`<p class="verse" style="text-align:left">${verse}<br><span class="ref">${ref}</span></p>`:''}<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="pk" data-again>Play again</button><button data-home>More games</button></div>`;
   el.appendChild(d);d.querySelector('[data-again]').onclick=()=>open(cur);d.querySelector('[data-home]').onclick=close;d.scrollIntoView({behavior:'smooth',block:'center'});};
 
