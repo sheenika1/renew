@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renew by God's Access</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, tender, faith-led; a soft room to breathe, never clinical
+   IDEA: a candlelit prayer room where each game is a little lit jewel box
+   PICTURE: a glowing heart-keyhole over still water, ripples breathing outward
+   COLOUR and TYPE: God's Access palette (royal plum, champagne gold, signature pink, pearl); Great Vibes logo, Playfair titles, Poppins body
+   LAYOUT: hero, safety note, grid of 10 game tiles; games open full-screen in a stage */
+:root{color-scheme:dark;--bg:#1f0f19;--plum:#321827;--card:#2b1523;--gold:#C8A24E;--pink:#E83D91;--pearl:#F3E9DC;--soft:#cdb6c2;--line:#4a2b3d}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--pearl);font:400 16px/1.6 Poppins,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+button{font:500 15px Poppins,sans-serif;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--pearl);padding:0 18px;cursor:pointer}
+button.pk{background:var(--pink);border-color:var(--pink);color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+input[type=text]{font:16px Poppins,sans-serif;color:var(--pearl);background:#ffffff10;border:1px solid var(--line);border-radius:12px;padding:12px;width:100%}
+a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;padding:clamp(28px,5vw,64px) max(5vw,16px) 24px;background:radial-gradient(120% 90% at 50% 0%,#4a1f38 0%,var(--bg) 70%);overflow:hidden}
+.hero .in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+.logo{font-family:"Great Vibes",cursive;font-size:clamp(56px,10vw,92px);color:var(--pink);line-height:.9;margin:0;text-shadow:0 0 30px #e83d9155}
+.by{color:var(--gold);font-size:14px;margin:6px 0 14px}
+.hero p.lead{color:var(--soft);max-width:30em}
+.gems{display:inline-flex;gap:8px;align-items:center;color:var(--gold);font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.water{width:100%;max-width:360px;margin:0 auto;display:block}
+.rip{fill:none;stroke:var(--gold);opacity:0;transform-origin:150px 200px;animation:rip 6s ease-out infinite}
+.rip:nth-child(2){animation-delay:2s}.rip:nth-child(3){animation-delay:4s}
+@keyframes rip{0%{transform:scale(.3);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+@media(max-width:600px){.hero .in{grid-template-columns:1fr}.water{max-width:240px}}
+</style>
+<header class="hero"><div class="in">
+  <div>
+    <p class="logo">Renew</p>
+    <p class="by">by God's Access · renew your mind, rest your soul</p>
+    <p class="lead">Ten quiet games to challenge your mind, calm your body and put the Word back in your heart. Play one when it's loud in your head. Collect a gem every time you finish.</p>
+    <span class="gems" id="gemcount">💎 0 of 10 gems</span>
+  </div>
+  <svg class="water" viewBox="0 0 300 280" aria-hidden="true">
+    <defs><radialGradient id="glow"><stop offset="0" stop-color="#E83D91" stop-opacity=".55"/><stop offset="1" stop-color="#E83D91" stop-opacity="0"/></radialGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d58a"/><stop offset="1" stop-color="#a8822f"/></linearGradient></defs>
+    <ellipse cx="150" cy="200" rx="140" ry="40" fill="#321827"/>
+    <g><ellipse class="rip" cx="150" cy="200" rx="60" ry="16" stroke-width="1.5"/><ellipse class="rip" cx="150" cy="200" rx="60" ry="16" stroke-width="1.5"/><ellipse class="rip" cx="150" cy="200" rx="60" ry="16" stroke-width="1.5"/></g>
+    <circle cx="150" cy="110" r="95" fill="url(#glow)"/>
+    <path d="M150 168 C 90 128 82 70 118 58 C 136 52 148 64 150 76 C 152 64 164 52 182 58 C 218 70 210 128 150 168Z" fill="#E83D91" stroke="url(#key)" stroke-width="4"/>
+    <circle cx="150" cy="98" r="11" fill="#1f0f19"/><path d="M144 104 L156 104 L160 134 L140 134Z" fill="#1f0f19"/>
+    <ellipse cx="150" cy="200" rx="34" ry="7" fill="#E83D91" opacity=".25"/>
+  </svg>
+</div></header>
+
+<style>
+.safe{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+.safe div{border:1px solid var(--gold);border-radius:16px;padding:14px 18px;background:#c8a24e12;font-size:14.5px;color:var(--soft)}
+.safe b{color:var(--gold);font-weight:500}
+</style>
+<div class="safe"><div><b>A gentle note:</b> Renew is a place to breathe, not a replacement for therapy, medication or professional care. If you're struggling in a serious way, please reach out to a counselor, doctor or someone you trust. If you're in crisis in the U.S., call or text <b>988</b> any time. Emergency: <b>911</b>.</div></div>
+
+<style>
+.grid{max-width:1040px;margin:0 auto;padding:28px max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.tile{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:18px;background:linear-gradient(160deg,#3a1b2e,#26121f);border:1px solid var(--line);position:relative;transition:transform .2s,border-color .2s}
+.tile:hover,.tile:focus-visible{transform:translateY(-3px);border-color:var(--pink)}
+.tile h3{font-size:21px;color:var(--pearl);margin:0}
+.tile .t{font-size:12.5px;color:var(--gold)}
+.tile p{margin:0;font-size:14px;color:var(--soft)}
+.tile .ok{position:absolute;top:14px;right:14px;font-size:18px;opacity:.25}
+.tile.won .ok{opacity:1}
+</style>
+<main class="grid" id="grid"></main>
+
+<style>
+.join{max-width:1040px;margin:0 auto 34px;padding:0 max(5vw,16px)}
+.join .in{border-radius:20px;padding:24px;background:linear-gradient(135deg,#4a1f38,#2b1523);border:1px solid var(--gold);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:center}
+.join h3{font-size:26px;margin:0 0 6px}
+.join p{margin:0;color:var(--soft);font-size:14.5px}
+.sform{display:flex;gap:8px;flex-wrap:wrap}
+.sform input[type=email]{flex:1 1 200px;font:16px Poppins,sans-serif;color:var(--pearl);background:#ffffff10;border:1px solid var(--line);border-radius:999px;padding:12px 16px;min-height:44px}
+.sform small{flex-basis:100%;font-size:12px;color:var(--soft)}
+@media(max-width:700px){.join .in{grid-template-columns:1fr}}
+</style>
+<section class="join" aria-label="Free devotional signup"><div class="in">
+  <div><h3>Get Faith Before Everything, free</h3><p>A 30-day devotional to put God first every morning, plus 10% off anything in God's Access Academy.</p></div>
+  <form class="sform" method="post" action="https://godsaccess.com/contact#contact_form" target="_blank" accept-charset="UTF-8">
+    <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓">
+    <input type="hidden" name="contact[tags]" value="newsletter,renew-games">
+    <input type="email" name="contact[email]" placeholder="Your email" required aria-label="Your email">
+    <button class="pk" type="submit">Send it to me</button>
+    <small>Opens the God's Access shop to confirm. Unsubscribe anytime.</small>
+  </form>
+</div></section>
+
+<style>
+.foot{text-align:center;padding:30px 16px 50px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+.foot .cta{display:inline-block;margin:10px 6px;padding:12px 22px;border-radius:999px;background:var(--pink);color:#fff;text-decoration:none;font-weight:500}
+.foot .cta.o{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+</style>
+<footer class="foot">
+  <p style="font-family:'Playfair Display',serif;font-size:22px;color:var(--pearl);margin:0 0 4px">Want to go deeper than a game?</p>
+  <p style="margin:0">Still Here is a peer-support course from someone who's walked it too.</p>
+  <a class="cta" href="https://godsaccess.com/collections/gods-access-academy">Explore God's Access Academy</a>
+  <a class="cta o" href="https://godsaccess.com">Shop God's Access</a>
+  <p style="margin-top:18px">© God's Access · @godsaccess · Know Your Worth. Guard Your Access.™</p>
+</footer>
+
+<style>
+.stage{position:fixed;inset:0;z-index:20;background:var(--bg);display:none;flex-direction:column;overflow:auto}
+.stage.on{display:flex}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+.bar h2{font-size:20px;margin:0}
+.play{flex:1;width:100%;max-width:620px;margin:0 auto;padding:20px 16px 40px}
+.how{color:var(--soft);font-size:14.5px;margin:0 0 16px}
+.verse{font-family:"Playfair Display",serif;font-size:19px;line-height:1.5;color:var(--pearl);border-left:2px solid var(--gold);padding-left:14px;margin:16px 0}
+.ref{font-size:13px;color:var(--gold)}
+.win{text-align:center;padding:20px;border:1px solid var(--gold);border-radius:18px;background:#c8a24e10;margin-top:18px}
+.win .g{font-size:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font-size:15px;padding:0 14px}
+.chips button.used{opacity:.25;pointer-events:none}
+.slot{min-height:64px;border:1px dashed var(--gold);border-radius:14px;padding:12px;font-family:"Playfair Display",serif;font-size:18px;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;border-radius:14px;padding:12px 16px;margin:8px 0;min-height:52px;line-height:1.4}
+.opt.right{background:#2f6b4f55;border-color:#7fd1a8}.opt.wrong{opacity:.45}
+.meter{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 16px}.meter i{display:block;height:100%;background:var(--pink);transition:width .4s}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.card{min-height:86px;border-radius:14px;border:1px solid var(--gold);background:linear-gradient(160deg,#4a1f38,#321827);font-size:13.5px;padding:8px;line-height:1.3}
+.card.up{background:var(--pearl);color:var(--plum)}.card.got{background:#E83D9133;border-color:var(--pink);color:var(--pearl)}
+.gemsq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:340px;margin:10px auto}
+.gemsq button{height:120px;border-radius:24px;border-width:2px;font-size:30px;opacity:.55;transition:opacity .15s,transform .15s}
+.gemsq button.lit{opacity:1;transform:scale(1.05);box-shadow:0 0 30px currentColor}
+.ws{display:grid;gap:3px;user-select:none;touch-action:none;max-width:420px;margin:0 auto}
+.ws span{aspect-ratio:1;display:grid;place-items:center;border-radius:8px;background:#ffffff0c;font-weight:500;font-size:clamp(13px,3.8vw,18px);cursor:pointer}
+.ws span.sel{background:var(--gold);color:var(--plum)}.ws span.f{background:var(--pink);color:#fff}
+.list{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.list span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line)}.list span.f{border-color:var(--pink);color:var(--pink);text-decoration:line-through}
+.pond{position:relative;height:300px;border-radius:20px;background:linear-gradient(#2a1a3a,#1a2b3d);overflow:hidden;margin-top:14px}
+.stone{position:absolute;padding:8px 14px;border-radius:999px;background:#e9dccf;color:#321827;font-size:14px;cursor:pointer;transition:transform 1.4s ease-in,opacity 1.4s;max-width:80%}
+.stone.cast{transform:translateY(260px) scale(.3);opacity:0}
+.ring{position:absolute;border:2px solid var(--gold);border-radius:50%;animation:ring 1.6s ease-out forwards;pointer-events:none}
+@keyframes ring{from{width:10px;height:4px;opacity:1}to{width:180px;height:50px;opacity:0;transform:translate(-85px,-23px)}}
+.garden{display:flex;justify-content:center;align-items:flex-end;gap:8px;height:150px;margin:10px 0}
+.bloom{font-size:34px;animation:grow .9s ease-out}
+@keyframes grow{from{transform:scale(0) translateY(30px)}}
+.bc{width:180px;height:180px;margin:14px auto;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;text-align:center;background:#E83D911a;transition:transform 4s ease-in-out;font-size:15px}
+.bc.in{transform:scale(1.25)}
+.stars{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.stars span{padding:6px 12px;border-radius:999px;background:#c8a24e22;font-size:14px;animation:grow .5s}
+.big{font-family:"Playfair Display",serif;font-size:44px;color:var(--gold);text-align:center;margin:6px 0}
+.pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px}
+.pairs button{border-radius:14px;min-height:56px;padding:8px 12px;text-align:left;line-height:1.3;font-size:14px}
+.pairs button.sel{background:var(--gold);color:var(--plum)}.pairs button.done{opacity:.3;pointer-events:none;border-color:var(--pink)}
+svg.un{width:100%;max-width:420px;display:block;margin:0 auto;touch-action:none;background:#ffffff06;border-radius:20px}
+</style>
+<style>
+.pop{position:fixed;inset:0;z-index:40;background:#0f070cb3;display:none;align-items:center;justify-content:center;padding:18px}
+.pop.on{display:flex}
+.pop .box{position:relative;width:min(420px,100%);border-radius:22px;padding:28px 24px 22px;text-align:center;background:radial-gradient(120% 80% at 50% 0%,#5a2440,#2b1523 70%);border:1px solid var(--gold);box-shadow:0 30px 60px -20px #000}
+.pop .x{position:absolute;top:8px;right:8px;border:0;font-size:22px;min-width:44px;color:var(--soft)}
+.pop h3{font-size:28px;margin:6px 0 8px}
+.pop p{color:var(--soft);font-size:15px;margin:0 0 16px}
+.pop .go{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;border-radius:999px;padding:13px 24px;font-weight:500}
+.pop .later{display:block;margin:12px auto 0;border:0;color:var(--soft);font-size:14px;text-decoration:underline}
+</style>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="poph"><div class="box">
+  <button class="x" id="popx" aria-label="Close">×</button>
+  <div id="popbody"></div>
+  <button class="later" id="poplater">Maybe later</button>
+</div></div>
+
+<div class="stage" id="stage" role="dialog" aria-modal="true" aria-labelledby="gtitle">
+  <div class="bar"><button id="back">← Games</button><h2 id="gtitle"></h2><button id="help" title="Need to talk now?">988</button></div>
+  <div class="play" id="play"></div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const K='renew-ga-v1';let W={};try{W=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(W))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+const G=[
+ {id:'verse',n:'Verse Restore',t:'Brain · the Word',d:'A scripture got scattered. Tap the words back into place.',f:verseGame},
+ {id:'truth',n:'Truth Swap',t:'Mindset',d:'A lie your mind tells you shows up. Pick the truth that answers it.',f:truthGame},
+ {id:'untangle',n:'Untangle',t:'Puzzle · calm',d:'Drag the gems until no lines cross. Untangle it like your thoughts.',f:untangleGame},
+ {id:'lantern',n:'Lantern Path',t:'Memory',d:'Watch the gems glow, then repeat the path. Each level unlocks a promise.',f:lanternGame},
+ {id:'fruit',n:'Fruit Match',t:'Memory · the Word',d:'Match each fruit of the Spirit to what it looks like in real life.',f:fruitGame},
+ {id:'cast',n:'Cast Your Cares',t:'Release',d:'Name what\'s heavy. Tap each stone to drop it in the water.',f:castGame},
+ {id:'garden',n:'Breath Garden',t:'Body · calm',d:'Breathe with the circle. Every full breath grows a flower.',f:gardenGame},
+ {id:'worthy',n:'Worthy Search',t:'Brain · affirmation',d:'Find the words God already says about you, hidden in the grid.',f:wordGame},
+ {id:'armor',n:'Armor Up',t:'Brain · the Word',d:'Match each piece of the armor of God to how you wear it today.',f:armorGame},
+ {id:'grat',n:'Gratitude Sprint',t:'Joy',d:'60 seconds. Name as many good things as you can. Watch them shine.',f:gratGame}];
+
+const drawGrid=()=>{$('grid').innerHTML=G.map(g=>`<button class="tile ${W[g.id]?'won':''}" data-g="${g.id}"><span class="ok">💎</span><span class="t">${g.t}</span><h3>${g.n}</h3><p>${g.d}</p></button>`).join('');
+  $('gemcount').textContent=`💎 ${G.filter(g=>W[g.id]).length} of 10 gems`;};
+drawGrid();
+let cur=null;
+const open=id=>{const g=G.find(x=>x.id===id);cur=id;$('gtitle').textContent=g.n;$('stage').classList.add('on');document.body.style.overflow='hidden';$('play').innerHTML='';g.f($('play'));history.replaceState(null,'','#'+id);};
+const close=()=>{cur=null;$('stage').classList.remove('on');document.body.style.overflow='';drawGrid();history.replaceState(null,'',location.pathname);};
+$('grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)open(t.dataset.g)});
+$('back').addEventListener('click',close);
+$('help').addEventListener('click',()=>{calm=true;hidePop();const p=$('play');p.innerHTML=`<h2>You don't have to carry this alone</h2><p class="how">If you're in the U.S., call or text <b style="color:var(--gold)">988</b> (Suicide & Crisis Lifeline), any time, day or night. You can also chat at 988lifeline.org. If you're in danger right now, call <b style="color:var(--gold)">911</b>. Outside the U.S., call your local emergency number.</p><p class="how">Reaching out isn't weakness. It's wisdom.</p><button class="pk" id="bk2">Back to games</button>`;$('bk2').onclick=close;});
+// gentle popups: each shows once, never after the 988 help screen this visit
+let calm=false;W.pops=W.pops||{};
+const FORM=`<form class="sform" style="justify-content:center" method="post" action="https://godsaccess.com/contact#contact_form" target="_blank" accept-charset="UTF-8"><input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter,renew-games"><input type="email" name="contact[email]" placeholder="Your email" required aria-label="Your email"><button class="pk" type="submit">Send it to me</button></form>`;
+const POPS={
+ 1:`<p class="lab" style="color:var(--gold);font-size:13px;margin:0">Your first gem 💎</p><h3 id="poph">Start every morning like this</h3><p>Get Faith Before Everything, a free 30-day devotional, plus 10% off God's Access Academy.</p>${FORM}`,
+ 3:`<p style="color:var(--gold);font-size:13px;margin:0">3 gems collected</p><h3 id="poph">Want to go deeper than a game?</h3><p>Still Here is a peer-support workbook for mental health and faith, from a woman who's walked it too.</p><a class="go" target="_blank" href="https://godsaccess.com/products/still-here">See Still Here</a>`,
+ 6:`<p style="color:var(--gold);font-size:13px;margin:0">6 gems, you're glowing</p><h3 id="poph">Heal without getting hard</h3><p>Healed, Not Hardened is a faith-led workbook for healing what hurt you, without losing your softness.</p><a class="go" target="_blank" href="https://godsaccess.com/collections/gods-access-academy">Explore the Academy</a>`,
+ 10:`<p style="color:var(--gold);font-size:13px;margin:0">All 10 gems 👑</p><h3 id="poph">You finished Renew</h3><p>Keep growing with interactive workbooks for healing, purpose and boundaries in God's Access Academy.</p><a class="go" target="_blank" href="https://godsaccess.com/collections/gods-access-academy">Visit God's Access Academy</a>`};
+const showPop=n=>{if(calm||W.pops[n]||!POPS[n])return;W.pops[n]=1;save();setTimeout(()=>{$('popbody').innerHTML=POPS[n];$('pop').classList.add('on');$('popx').focus()},1600)};
+const hidePop=()=>$('pop').classList.remove('on');
+$('popx').onclick=hidePop;$('poplater').onclick=hidePop;$('pop').addEventListener('click',e=>{if(e.target.id==='pop')hidePop()});
+$('pop').addEventListener('submit',()=>setTimeout(hidePop,300));
+const win=(el,verse,ref)=>{const had=G.filter(g=>W[g.id]).length;W[cur]=1;save();const now=G.filter(g=>W[g.id]).length;if(now>had)showPop(now);const d=document.createElement('div');d.className='win';d.innerHTML=`<div class="g">💎</div><h3>Gem collected</h3>${verse?`<p class="verse" style="text-align:left">${verse}<br><span class="ref">${ref}</span></p>`:''}<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="pk" data-again>Play again</button><button data-home>More games</button></div>`;
+  el.appendChild(d);d.querySelector('[data-again]').onclick=()=>open(cur);d.querySelector('[data-home]').onclick=close;d.scrollIntoView({behavior:'smooth',block:'center'});};
+
+// 1 Verse Restore
+const VERSES=[['Be still, and know that I am God','Psalm 46:10'],['The LORD is nigh unto them that are of a broken heart','Psalm 34:18'],['Casting all your care upon him; for he careth for you','1 Peter 5:7'],['I can do all things through Christ which strengtheneth me','Philippians 4:13'],['Weeping may endure for a night, but joy cometh in the morning','Psalm 30:5'],['God hath not given us the spirit of fear; but of power, and of love, and of a sound mind','2 Timothy 1:7'],['He healeth the broken in heart, and bindeth up their wounds','Psalm 147:3'],['Be ye transformed by the renewing of your mind','Romans 12:2']];
+function verseGame(el){const order=shuf(VERSES).slice(0,3);let r=0,miss=0;
+  const round=()=>{const [v,ref]=order[r];const words=v.split(' ');let pos=0;
+    el.innerHTML=`<p class="how">Verse ${r+1} of 3 · tap the words in order. Wrong taps just shake, no pressure.</p><div class="slot" id="slot"></div><div class="chips" id="pool">${shuf(words.map((w,i)=>({w,i}))).map(o=>`<button data-i="${o.i}">${esc(o.w)}</button>`).join('')}</div><p class="ref" style="margin-top:14px">${ref}</p>`;
+    $('pool').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(words[+b.dataset.i]===words[pos]){b.classList.add('used');pos++;$('slot').textContent=words.slice(0,pos).join(' ');
+        if(pos===words.length){r++;setTimeout(()=>r<3?round():(el.innerHTML='<p class="how">All three verses restored. Read them once more, slowly.</p>'+order.map(([v,f])=>`<p class="verse">${v}<br><span class="ref">${f}</span></p>`).join(''),win(el)),700);}}
+      else{miss++;b.animate([{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'none'}],{duration:250});}};};
+  round();}
+
+// 2 Truth Swap
+const LIES=[['I\'m too much for people.','I am fearfully and wonderfully made, and the right people can hold all of me.','I should shrink so nobody leaves.','Nobody will ever understand me.'],
+ ['If I rest, I\'m falling behind.','Rest is obedience, not laziness. Even God rested.','I\'ll rest when everything is done.','Rest is for people with easier lives.'],
+ ['I should be over this by now.','Healing has no deadline. I\'m allowed to take the time I need.','Something is wrong with me for still hurting.','Other people healed faster, so I\'m failing.'],
+ ['Asking for help makes me weak.','Asking for help is strength. Even Jesus let others carry the cross.','Strong women handle it alone.','If I ask, I\'ll be a burden.'],
+ ['My worst day defines me.','I am more than my worst moment. His mercies are new every morning.','People will always remember me at my lowest.','I\'ve ruined it for good.'],
+ ['I have to keep everyone happy.','I can love people and still have boundaries. Their feelings aren\'t mine to manage.','If they\'re upset, it\'s my fault.','Peace means never saying no.'],
+ ['My feelings are too big to be real.','My feelings are real signals. I can feel them without letting them drive.','I\'m being dramatic.','I should push it down.'],
+ ['I\'m alone in this.','I am never alone. He will never leave me nor forsake me, and others have walked this too.','Nobody has ever felt this.','I have to figure it out myself.']];
+function truthGame(el){const set=shuf(LIES).slice(0,6);let i=0,score=0;
+  const q=()=>{const [lie,truth,...wr]=set[i];el.innerHTML=`<p class="how">Round ${i+1} of 6 · score ${score}</p><div class="meter"><i style="width:${i/6*100}%"></i></div><p style="font-size:13px;color:var(--soft);margin:0">The thought:</p><p class="verse">"${esc(lie)}"</p><p style="font-size:13px;color:var(--soft)">Which one is the truth?</p>${shuf([truth,...wr]).map(o=>`<button class="opt" data-t="${o===truth}">${esc(o)}</button>`).join('')}`;
+    el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{el.querySelectorAll('.opt').forEach(x=>{x.disabled=true;x.classList.add(x.dataset.t==='true'?'right':'wrong')});if(b.dataset.t==='true')score++;
+      setTimeout(()=>{i++;i<6?q():(el.innerHTML=`<p class="big">${score} / 6</p><p class="how" style="text-align:center">Every time you choose the truth on purpose, it gets easier to hear it on your own.</p>`,win(el,'And ye shall know the truth, and the truth shall make you free.','John 8:32'))},1300);});};
+  q();}
+
+// 3 Untangle
+function untangleGame(el){let lvl=W.untLvl||1;
+  const start=()=>{const n=Math.min(5+lvl,11);const E=[];for(let i=0;i<n;i++)E.push([i,(i+1)%n]);for(let k=2;k<n-1;k+=2)E.push([0,k]);if(n>6)for(let k=3;k<n-1;k+=4)E.push([1,k]);
+    const ang=shuf([...Array(n).keys()]);let P=ang.map(a=>[150+115*Math.cos(a/n*2*Math.PI),150+115*Math.sin(a/n*2*Math.PI)]);
+    el.innerHTML=`<p class="how">Level ${lvl} · drag the gems until no lines cross. Crossings left: <b id="cx" style="color:var(--pink)"></b></p><svg class="un" id="un" viewBox="0 0 300 300"></svg>`;
+    const s=$('un');let drag=-1,done=false,moved=false;
+    const cross=(a,b,c,d)=>{if(a===c||a===d||b===c||b===d)return false;const o=(p,q,r)=>Math.sign((q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]));const[A,B,C,D]=[P[a],P[b],P[c],P[d]];return o(A,B,C)!==o(A,B,D)&&o(C,D,A)!==o(C,D,B)};
+    const draw=()=>{let bad=new Set(),cnt=0;for(let i=0;i<E.length;i++)for(let j=i+1;j<E.length;j++)if(cross(...E[i],...E[j])){bad.add(i);bad.add(j);cnt++}
+      s.innerHTML=E.map(([a,b],i)=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="${bad.has(i)?'#E83D91':'#C8A24E'}" stroke-width="2.5" stroke-linecap="round"/>`).join('')+P.map((p,i)=>`<circle data-i="${i}" cx="${p[0]}" cy="${p[1]}" r="13" fill="#F3E9DC" stroke="#E83D91" stroke-width="3" style="cursor:grab"/>`).join('');
+      $('cx').textContent=cnt;if(!cnt&&!moved){start();return}if(!cnt&&!done&&drag<0){done=true;W.untLvl=lvl+1;save();lvl++;const m=document.createElement('div');m.innerHTML=`<p class="verse">Peace. That's what it looks like when nothing is pulling against itself.</p><button class="pk" id="nx">Next level</button>`;el.appendChild(m);$('nx').onclick=start;win(el,'For God is not the author of confusion, but of peace.','1 Corinthians 14:33');}};
+    const pt=e=>{const p=s.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const r=p.matrixTransform(s.getScreenCTM().inverse());return[Math.max(14,Math.min(286,r.x)),Math.max(14,Math.min(286,r.y))]};
+    s.addEventListener('pointerdown',e=>{const c=e.target.closest('circle');if(!c||done)return;drag=+c.dataset.i;s.setPointerCapture(e.pointerId)});
+    s.addEventListener('pointermove',e=>{if(drag<0)return;moved=true;P[drag]=pt(e);draw()});
+    s.addEventListener('pointerup',()=>{drag=-1;draw()});
+    draw();};
+  start();}
+
+// 4 Lantern Path
+const PROM=['You are seen.','You are loved.','You are not too late.','You are held.','You are chosen.','You are healing.','You are strong.','You are His.'];
+function lanternGame(el){const C=['#E83D91','#C8A24E','#b38cff','#7fd1c4'];let seq=[],inp=0,busy=true;
+  el.innerHTML=`<p class="how">Watch the gems light up, then tap them in the same order. Reach level 6 for your gem.</p><p class="big" id="lv">Level 1</p><div class="gemsq" id="gq">${C.map((c,i)=>`<button data-i="${i}" style="color:${c};border-color:${c};background:${c}22" aria-label="Gem ${i+1}">◆</button>`).join('')}</div><p class="verse" id="pr" style="text-align:center;border:0;padding:0;min-height:30px"></p><div style="text-align:center"><button class="pk" id="go">Start</button></div>`;
+  const B=[...el.querySelectorAll('#gq button')];
+  const flash=async i=>{B[i].classList.add('lit');await wait(420);B[i].classList.remove('lit');await wait(180)};
+  const next=async()=>{busy=true;seq.push(Math.random()*4|0);inp=0;$('lv').textContent='Level '+seq.length;await wait(500);for(const i of seq)await flash(i);busy=false};
+  $('go').onclick=()=>{$('go').style.display='none';seq=[];$('pr').textContent='';next()};
+  $('gq').onclick=async e=>{const b=e.target.closest('button');if(!b||busy)return;const i=+b.dataset.i;flash(i);
+    if(i!==seq[inp]){busy=true;$('pr').textContent='That\'s okay. Breathe and try again.';$('go').textContent='Try again';$('go').style.display='';return}
+    inp++;if(inp===seq.length){$('pr').textContent=PROM[(seq.length-1)%PROM.length];if(seq.length===6&&!el.querySelector('.win'))win(el,'Thy word is a lamp unto my feet, and a light unto my path.','Psalm 119:105');await wait(700);next()}};}
+
+// 5 Fruit Match
+const FRUIT=[['Love','Choosing someone\'s good, even when it costs you'],['Joy','Gladness that stays when circumstances shift'],['Peace','Calm inside, even if it\'s loud outside'],['Patience','Waiting without giving up on people or God'],['Kindness','Being gentle with others and with yourself'],['Self-control','Feeling it fully without letting it drive']];
+function fruitGame(el){const deck=shuf(FRUIT.flatMap(([a,b],i)=>[{k:i,t:a},{k:i,t:b}]));let up=[],got=0,moves=0,lock=false;
+  el.innerHTML=`<p class="how">Flip two cards. Match each fruit of the Spirit to its meaning. Moves: <b id="mv" style="color:var(--gold)">0</b></p><div class="cards" id="cd">${deck.map((c,i)=>`<button class="card" data-i="${i}">✦</button>`).join('')}</div>`;
+  $('cd').onclick=async e=>{const b=e.target.closest('.card');if(!b||lock||b.classList.contains('up')||b.classList.contains('got'))return;const c=deck[+b.dataset.i];b.classList.add('up');b.textContent=c.t;up.push([b,c]);
+    if(up.length===2){moves++;$('mv').textContent=moves;lock=true;const[[b1,c1],[b2,c2]]=up;up=[];
+      if(c1.k===c2.k){await wait(350);b1.className=b2.className='card got';got++;if(got===6)win(el,'But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance.','Galatians 5:22-23')}
+      else{await wait(1100);[b1,b2].forEach(x=>{x.classList.remove('up');x.textContent='✦'})}lock=false}};}
+
+// 6 Cast Your Cares
+function castGame(el){let cast=0;
+  el.innerHTML=`<p class="how">Type something that's weighing on you and press Add. It becomes a stone. When you're ready, tap it to give it to God. Cast three to collect your gem.</p><div style="display:flex;gap:8px"><input type="text" id="cw" placeholder="e.g. what people are saying about me" maxlength="60"><button class="pk" id="ca">Add</button></div><div class="pond" id="pond"><p style="position:absolute;bottom:10px;width:100%;text-align:center;color:#ffffff55;font-size:13px;margin:0">still water</p></div>`;
+  const add=()=>{const v=$('cw').value.trim();if(!v)return;$('cw').value='';const s=document.createElement('button');s.className='stone';s.textContent=v;s.style.left=(5+Math.random()*45)+'%';s.style.top=(8+Math.random()*40)+'%';$('pond').appendChild(s);
+    s.onclick=()=>{s.classList.add('cast');const r=document.createElement('div');r.className='ring';r.style.left=s.offsetLeft+s.offsetWidth/2+'px';r.style.top='255px';setTimeout(()=>{$('pond').appendChild(r);s.remove()},1200);setTimeout(()=>r.remove(),3000);
+      cast++;if(cast===3&&!el.querySelector('.win'))setTimeout(()=>win(el,'Casting all your care upon him; for he careth for you.','1 Peter 5:7'),1500)}};
+  $('ca').onclick=add;$('cw').onkeydown=e=>{if(e.key==='Enter')add()};}
+
+// 7 Breath Garden
+function gardenGame(el){const F=['🌷','🌸','🌺','🌼','🌹','💐'];let n=0,run=false;
+  el.innerHTML=`<p class="how">Box breathing: in for 4, hold for 4, out for 4, hold for 4. Grow six flowers. If you feel dizzy, breathe normally.</p><div class="garden" id="gd"></div><div class="bc" id="bc">Ready when you are</div><div style="text-align:center"><button class="pk" id="gb">Begin</button></div>`;
+  $('gb').onclick=async()=>{if(run)return;run=true;$('gb').style.display='none';const c=$('bc');
+    for(;n<6;n++){for(const[t,big]of[['Breathe in',1],['Hold',1],['Breathe out',0],['Hold',0]]){c.classList.toggle('in',!!big);for(let s=4;s>0;s--){c.textContent=t+' · '+s;await wait(1000)}}const f=document.createElement('span');f.className='bloom';f.textContent=F[n];$('gd').appendChild(f)}
+    c.textContent='Your garden is grown';c.classList.remove('in');win(el,'He leadeth me beside the still waters. He restoreth my soul.','Psalm 23:2-3')};}
+
+// 8 Worthy Search
+function wordGame(el){const WORDS=shuf(['WORTHY','CHOSEN','HEALED','LOVED','PEACE','STRONG','FREE','KEPT','HOPE','WHOLE']).slice(0,7);const N=9;const g=Array.from({length:N},()=>Array(N).fill(''));
+  const D=[[0,1],[1,0],[1,1]];
+  for(const w of WORDS){for(let t=0;t<300;t++){const[dr,dc]=D[Math.random()*3|0];const r=Math.random()*(N-dr*(w.length-1))|0,c=Math.random()*(N-dc*(w.length-1))|0;
+    if([...w].every((ch,i)=>{const x=g[r+dr*i][c+dc*i];return!x||x===ch})){[...w].forEach((ch,i)=>g[r+dr*i][c+dc*i]=ch);break}}}
+  const AB='ABCDEFGHIKLMNOPRSTUWY';for(const row of g)for(let c=0;c<N;c++)if(!row[c])row[c]=AB[Math.random()*AB.length|0];
+  const found=new Set();let first=null;
+  el.innerHTML=`<p class="how">Tap the first letter of a word, then the last letter. Find all ${WORDS.length}.</p><div class="list" id="wl"></div><div class="ws" id="ws" style="grid-template-columns:repeat(${N},1fr)">${g.flat().map((ch,i)=>`<span data-i="${i}">${ch}</span>`).join('')}</div>`;
+  const cells=[...el.querySelectorAll('.ws span')];
+  const list=()=>{$('wl').innerHTML=WORDS.map(w=>`<span class="${found.has(w)?'f':''}">${w}</span>`).join('')};list();
+  $('ws').onclick=e=>{const s=e.target.closest('span');if(!s)return;const i=+s.dataset.i;
+    if(first===null){first=i;s.classList.add('sel');return}
+    const[r1,c1,r2,c2]=[first/N|0,first%N,i/N|0,i%N];cells[first].classList.remove('sel');first=null;
+    const dr=Math.sign(r2-r1),dc=Math.sign(c2-c1),len=Math.max(Math.abs(r2-r1),Math.abs(c2-c1))+1;
+    if(!(r1===r2||c1===c2||Math.abs(r2-r1)===Math.abs(c2-c1)))return;
+    const idx=[...Array(len)].map((_,k)=>(r1+dr*k)*N+c1+dc*k);const word=idx.map(k=>cells[k].textContent).join('');const rev=[...word].reverse().join('');
+    const hit=WORDS.find(w=>!found.has(w)&&(w===word||w===rev));if(hit){found.add(hit);idx.forEach(k=>cells[k].classList.add('f'));list();if(found.size===WORDS.length)win(el,'Ye are a chosen generation, a royal priesthood.','1 Peter 2:9')}};}
+
+// 9 Armor Up
+const ARM=[['Belt of truth','Refusing the lies your mind repeats at 2 a.m.'],['Breastplate of righteousness','Guarding your heart by living right, even when no one sees'],['Shoes of peace','Walking into hard rooms calm instead of ready to fight'],['Shield of faith','Blocking fear with what God already promised'],['Helmet of salvation','Remembering who you are and whose you are'],['Sword of the Spirit','Speaking the Word out loud over your situation']];
+function armorGame(el){const L=shuf(ARM.map((a,i)=>({i,t:a[0]}))),R=shuf(ARM.map((a,i)=>({i,t:a[1]})));let sel=null,ok=0,miss=0;
+  el.innerHTML=`<p class="how">Tap a piece of armor, then tap how you wear it in real life.</p><div class="pairs" id="pa"><div>${L.map(o=>`<button data-s="L" data-i="${o.i}" style="width:100%;margin-bottom:8px">${o.t}</button>`).join('')}</div><div>${R.map(o=>`<button data-s="R" data-i="${o.i}" style="width:100%;margin-bottom:8px">${o.t}</button>`).join('')}</div></div>`;
+  $('pa').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.s==='L'){el.querySelectorAll('[data-s=L]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b;return}
+    if(!sel)return;if(sel.dataset.i===b.dataset.i){sel.className=b.className='done';ok++;sel=null;if(ok===6)win(el,'Put on the whole armour of God, that ye may be able to stand.','Ephesians 6:11')}
+    else{miss++;b.animate([{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'none'}],{duration:250})}};}
+
+// 10 Gratitude Sprint
+function gratGame(el){let list=[],t=60,timer=null;
+  el.innerHTML=`<p class="how">You have 60 seconds. Type anything good, big or tiny, and press Enter. Reach 7 for your gem. Your best: ${W.gratBest||0}</p><p class="big" id="gt">60</p><div style="display:flex;gap:8px"><input type="text" id="gi" placeholder="My kids' laugh..." maxlength="50"><button class="pk" id="gs">Start</button></div><div class="stars" id="st"></div>`;
+  const add=()=>{if(!timer)return;const v=$('gi').value.trim();if(!v)return;list.push(v);$('gi').value='';const s=document.createElement('span');s.textContent='✦ '+v;$('st').appendChild(s)};
+  $('gs').onclick=()=>{if(timer){add();return}list=[];$('st').innerHTML='';t=60;$('gs').textContent='Add';$('gi').focus();
+    timer=setInterval(()=>{t--;$('gt').textContent=t;if(t<=0){clearInterval(timer);timer=null;$('gs').textContent='Again';W.gratBest=Math.max(W.gratBest||0,list.length);save();
+      const p=document.createElement('p');p.className='how';p.style.textAlign='center';p.textContent=`${list.length} good things in one minute. They were there the whole time.`;el.appendChild(p);if(list.length>=7)win(el,'This is the day which the LORD hath made; we will rejoice and be glad in it.','Psalm 118:24')}},1000)};
+  $('gi').onkeydown=e=>{if(e.key==='Enter')add()};}
+
+const h=location.hash.slice(1);if(G.some(g=>g.id===h))open(h);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)close()});
+}
+</script>
+</body>
+</html>
