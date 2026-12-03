@@ -89,8 +89,8 @@ a{color:var(--gold)}
 </style>
 <section class="music" aria-label="Music"><div class="in">
   <h3>Love the music?</h3>
-  <p>Every song in Renew is by Alisha Inari, written for women who are healing, growing and learning their worth. Stream her on your favorite platform, and find more of her songs in the God's Access shop.</p>
-  <div class="plat"><a href="https://open.spotify.com/artist/5Mm6BCn3xScFK1TTqzTDyF" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/her-light-single/1884796913" target="_blank" rel="noopener">Apple Music</a><a href="https://music.amazon.in/artists/B0FYRD358P/alisha-inari" target="_blank" rel="noopener">Amazon Music</a><a class="shop" href="https://godsaccess.com" target="_blank" rel="noopener">More songs in the shop</a></div>
+  <p>Every song in Renew is by Alisha Inari, written for women who are healing, growing and learning their worth. Stream her on your favorite platform.</p>
+  <div class="plat"><a href="https://open.spotify.com/artist/5Mm6BCn3xScFK1TTqzTDyF" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/her-light-single/1884796913" target="_blank" rel="noopener">Apple Music</a><a href="https://music.amazon.in/artists/B0FYRD358P/alisha-inari" target="_blank" rel="noopener">Amazon Music</a></div>
 </div></section>
 <footer class="foot">
   <p style="font-family:'Playfair Display',serif;font-size:22px;color:var(--pearl);margin:0 0 4px">Want to go deeper than a game?</p>
@@ -501,7 +501,7 @@ const playM=()=>{if(W.muted)return;if(!aud.src)setTrack();aud.play().then(()=>{s
 aud.addEventListener('ended',()=>{si=(si+1)%SONGS.length;setTrack();playM()});
 $('mnext').onclick=()=>{si=(si+1)%SONGS.length;setTrack();if(W.muted){W.muted=0;save();drawTog()}playM()};
 $('mtog').onclick=()=>{W.muted=W.muted?0:1;save();drawTog();if(W.muted)aud.pause();else playM()};
-$('mstream').onclick=()=>{$('popbody').innerHTML=`<p style="color:var(--gold);font-size:13px;margin:0">${esc(SONGS[si][0])} · Alisha Inari</p><h3 id="poph">Love this song?</h3><p>Stream Alisha Inari on your favorite platform, or find more of her songs in the God's Access shop.</p><div class="plat" style="flex-direction:column"><a href="https://open.spotify.com/artist/5Mm6BCn3xScFK1TTqzTDyF" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/her-light-single/1884796913" target="_blank" rel="noopener">Apple Music</a><a href="https://music.amazon.in/artists/B0FYRD358P/alisha-inari" target="_blank" rel="noopener">Amazon Music</a><a class="shop" href="https://godsaccess.com" target="_blank" rel="noopener">More songs in the shop</a></div>`;$('pop').classList.add('on')};
+$('mstream').onclick=()=>{$('popbody').innerHTML=`<p style="color:var(--gold);font-size:13px;margin:0">${esc(SONGS[si][0])} · Alisha Inari</p><h3 id="poph">Love this song?</h3><p>Stream Alisha Inari on your favorite platform.</p><div class="plat" style="flex-direction:column"><a href="https://open.spotify.com/artist/5Mm6BCn3xScFK1TTqzTDyF" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/album/her-light-single/1884796913" target="_blank" rel="noopener">Apple Music</a><a href="https://music.amazon.in/artists/B0FYRD358P/alisha-inari" target="_blank" rel="noopener">Amazon Music</a></div>`;$('pop').classList.add('on')};
 setTrack();drawTog();playM();
 const firstTouch=e=>{if(e.target.closest&&e.target.closest('.mp'))return;if(!started)playM();if(started){document.removeEventListener('pointerdown',firstTouch);document.removeEventListener('keydown',firstTouch)}};
 document.addEventListener('pointerdown',firstTouch);document.addEventListener('keydown',firstTouch);
